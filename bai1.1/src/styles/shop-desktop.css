@@ -1,0 +1,54 @@
+/* SHOP.CO desktop layout — Figma frame 4356:7610 (1440px) */
+@media (min-width: 801px) {
+  .shop-home .shell {
+    width: min(1240px, calc(100% - 48px));
+  }
+  .shop-home .header {
+    height: 96px;
+  }
+
+  .shop-home .hero {
+    height: 663px;
+  }
+  .shop-home .hero-content {
+    grid-template-columns: 51% 49%;
+  }
+  .shop-home .hero-copy {
+    padding-top: 94px;
+  }
+  .shop-home .hero h1 {
+    max-width: 600px;
+    font-size: 64px;
+    line-height: 64px;
+  }
+  .shop-home .hero-image img {
+    object-position: center top;
+  }
+
+  .shop-home .product-section {
+    padding: 72px 0 64px;
+  }
+  .shop-home .product-row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .shop-home .style-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .shop-home .style-grid .style-1 {
+    grid-column: span 2;
+  }
+  .shop-home .style-grid .style-2 {
+    grid-column: span 3;
+  }
+  .shop-home .style-grid .style-3 {
+    grid-column: span 3;
+  }
+  .shop-home .style-grid .style-4 {
+    grid-column: span 2;
+  }
+
+  .shop-home .footer-grid {
+    grid-template-columns: 1.65fr repeat(4, 1fr);
+  }
+}

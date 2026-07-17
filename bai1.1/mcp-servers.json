@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "Figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  },
+  "tool": "get_design_context",
+  "arguments": {
+    "url": "https://www.figma.com/design/dhN6wj3hLiEvMwigWk7EYu/training?node-id=0-1&p=f&t=tkSVioqf2XX0T3bN-0"
+  }
+}
