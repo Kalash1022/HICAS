@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+references/implementation-*.png
+references/final-*.png
+references/mobile*.png

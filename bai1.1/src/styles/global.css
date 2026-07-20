@@ -949,6 +949,37 @@ a {
 .shop-home .payment-methods img {
   mix-blend-mode: multiply;
 }
+.payment-methods,
+.shop-home .payment-methods {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  overflow: visible;
+  background: transparent;
+}
+.payment-methods img,
+.shop-home .payment-methods img {
+  width: 46px;
+  height: auto;
+  flex: 0 0 46px;
+  display: block;
+  border-radius: 4px;
+  background: transparent;
+  mix-blend-mode: normal;
+  filter: none;
+}
+@media (max-width: 800px) {
+  .payment-methods,
+  .shop-home .payment-methods {
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    gap: 8px;
+  }
+}
 .rating {
   display: flex;
   align-items: center;

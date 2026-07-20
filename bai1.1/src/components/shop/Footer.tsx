@@ -14,12 +14,20 @@ const socials = [
   { label: "GitHub", path: <path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-2c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1 1.6 1 .9 1.6 2.4 1.1 2.9.9.1-.7.4-1.1.7-1.3-2.2-.2-4.6-1.1-4.6-5A3.9 3.9 0 0 1 6.8 8.7c-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1a9.7 9.7 0 0 1 5.1 0C16.7 5.7 17.6 6 17.6 6c.6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1.1 2.8c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z" /> },
 ];
 
+const paymentMethods = [
+  ["Visa", "/assets/payment-visa.png"],
+  ["Mastercard", "/assets/payment-mastercard.png"],
+  ["PayPal", "/assets/payment-paypal.png"],
+  ["Apple Pay", "/assets/payment-apple-pay.png"],
+  ["Google Pay", "/assets/payment-google-pay.png"],
+];
+
 export function Footer() {
   return <footer id="newsletter">
     <div className="newsletter shell"><h2>STAY UP TO DATE ABOUT OUR LATEST OFFERS</h2><form onSubmit={(event) => event.preventDefault()}><label><Icon name="mail"/><input type="email" placeholder="Enter your email address" aria-label="Email address"/></label><button type="submit">Subscribe to Newsletter</button></form></div>
     <div className="footer"><div className="footer-grid shell">
       <div className="footer-about"><a className="logo" href="#" aria-label="Shop.co home">SHOP.CO</a><p>We have clothes that suit your style and that you’re proud to wear. From women to men.</p><div className="socials">{socials.map(({label,path}) => <a href="#" aria-label={label} key={label}><svg viewBox="0 0 24 24" aria-hidden="true">{path}</svg></a>)}</div></div>
       {groups.map(([title,...links]) => <nav className="footer-group" aria-label={title} key={title}><h3>{title}</h3>{links.map(link => <a href="#" key={link}>{link}</a>)}</nav>)}
-    </div><div className="copyright shell"><span>Shop.co © 2000–2026, All Rights Reserved</span><div className="payment-methods" aria-label="Accepted payment methods"><img src="/assets/payment-methods-no-background.png" alt="Visa, Mastercard, PayPal, Apple Pay and Google Pay"/></div></div></div>
+    </div><div className="copyright shell"><span>Shop.co © 2000–2026, All Rights Reserved</span><div className="payment-methods" aria-label="Accepted payment methods">{paymentMethods.map(([name, src]) => <img src={src} alt={name} key={name}/>)}</div></div></div>
   </footer>;
 }
